@@ -104,7 +104,7 @@
     "autoprefixer": "^10.6.0",
     "drizzle-kit": "^0.31.10",
     "esbuild": "^0.28.2",
-    "http-proxy-middleware": "^4.2.0",
+    "http-proxy-middleware": "^4.2.2",
     "jsdom": "^30.0.1",
     "pnpm": "^11.21.0",
     "postcss": "^8.5.28",
